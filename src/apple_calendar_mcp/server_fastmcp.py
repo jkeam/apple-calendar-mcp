@@ -476,3 +476,7 @@ def delete_events(
     if not_found:
         msg += f"\nNot found ({len(not_found)}): {', '.join(not_found)}"
     return msg
+
+
+if __name__ == "__main__":
+    mcp.run()
